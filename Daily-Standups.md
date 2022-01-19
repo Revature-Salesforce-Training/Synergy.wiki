@@ -7,7 +7,7 @@ Playing with the wiki to see if we want to use tables to organize our standups:
 | doing | listen lecture on git, html/css, overview of one-on-ones tests and QA |
 | blockers | none |
 
-### 2022.01.19 - Andrew Krage 
+## 2022.01.19 - Andrew Krage 
 
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>listen to orientation, account setup</td>       
