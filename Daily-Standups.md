@@ -6,6 +6,7 @@ Playing with the wiki to see if we want to use tables to organize our standups:
 | did | listen to orientation, account setup |
 | doing | listen lecture on git, html/css, overview of one-on-ones tests and QA |
 | blockers | none |
+* header is required for markdown table
 
 ### 2022.01.19 - Andrew Krage 
 
