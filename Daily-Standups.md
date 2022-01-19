@@ -8,7 +8,8 @@
 
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>listen to orientation, account setup</td>       
-  <tr><td>doing </td><td>listen lecture on git, html/css, overview of one-on-ones tests and QA</td>       
+  <tr><td>doing </td><td>listen lecture on git, html/css, overview of one-on-ones tests and QA</td>   
+  <tr><td>blockers</td><td>none</td></tr>    
 </table>
 
 Table examples
