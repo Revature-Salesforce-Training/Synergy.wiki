@@ -4,7 +4,7 @@ Playing with the wiki to see if we want to use tables to organize our standups:
 | 2022.01.19 | Andrew Krage |
 |---|:---|
 | did | listen to orientation, account setup |
-| doing | listen lecture on git, html/css, overview of one-on-ones tests and QA |
+| doing | listen to lecture on git, html/css, overview of one-on-ones tests and QA |
 | blockers | none |
 * header is required for markdown table
 
@@ -12,7 +12,7 @@ Playing with the wiki to see if we want to use tables to organize our standups:
 
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>listen to orientation, account setup</td>       
-  <tr><td>doing </td><td>listen lecture on git, html/css, overview of one-on-ones tests and QA</td>   
+  <tr><td>doing </td><td>listen to lecture on git, html/css, overview of one-on-ones tests and QA</td>   
   <tr><td>blockers</td><td>none</td></tr>    
 </table>
 
