@@ -1,3 +1,6 @@
+
+Playing with the wiki to see if we want to use tables to organize our standups:
+
 | 2022.01.19 | Andrew Krage |
 |---|:---|
 | did | listen to orientation, account setup |
