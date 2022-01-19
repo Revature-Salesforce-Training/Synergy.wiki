@@ -4,9 +4,11 @@
 | doing | listen lecture on git, html/css, overview of one-on-ones tests and QA |
 | blockers | none |
 
+# 2022.01.19 - Andrew Krage 
+
 <table style="margin-left: auto; margin-right: auto;">
-  <tr><td>Juicy Apples</td>   <td>1.99</td>       <td>739</td></tr>
-  <tr><td>Bananas</td>        <td>1.89</td>       <td>6</td></tr>
+  <tr><td>did</td><td>listen to orientation, account setup</td>       
+  <tr><td>doing </td><td>listen lecture on git, html/css, overview of one-on-ones tests and QA</td>       
 </table>
 
 Table examples
