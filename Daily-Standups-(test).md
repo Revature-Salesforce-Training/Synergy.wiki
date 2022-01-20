@@ -8,18 +8,19 @@ Playing with the wiki to see if we want to use tables to organize our standups:
 | blockers | none |
 * header is required for markdown table
 
-### 2022.01.19 - Andrew Krage 
+# 2022.01.19
+### Andrew Krage 
 
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-listen to orientation, account setup
-</td>       
+    listen to orientation, account setup
+  </td>       
   <tr><td>doing </td><td>
-listen to lecture on git, html/css, overview of one-on-ones tests and QA
-</td>   
+    listen to lecture on git, html/css, overview of one-on-ones tests and QA
+  </td>   
   <tr><td>blockers</td><td>
-none
-</td></tr>    
+    none
+  </td></tr>    
 </table>
 
 Table examples
