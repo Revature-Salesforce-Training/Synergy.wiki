@@ -10,6 +10,11 @@ did: looked up html/css tutorial for game, book, etc.
 doing: looking @ w3 schools
 blockers: 
 
+David:
+did: studied javascript
+doing: none
+blockers: none
+
 (didn't have time to finish due to being pulled back into the main room)
 
 | 2022.01.19 | Andrew Krage |
