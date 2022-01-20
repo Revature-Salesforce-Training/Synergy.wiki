@@ -13,6 +13,7 @@ Playing with the wiki to see if we want to use tables to organize our standups:
     things preventing you from executing your plan
   </td></tr>    
 </table>
+
 ### Person Two
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
