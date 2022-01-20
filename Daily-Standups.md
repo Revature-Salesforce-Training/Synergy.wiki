@@ -1,3 +1,16 @@
+2022.01.20
+
+Whitney
+did: listen to orientation, account setup 
+doing: playing with the website from yesterday, HTML/CSS
+blockers: none
+
+Headphone Mike
+did: looked up html/css tutorial for game, book, etc.
+doing: looking @ w3 schools
+blockers: 
+
+(didn't have time to finish due to being pulled back into the main room)
 
 | 2022.01.19 | Andrew Krage |
 |---|:---|
