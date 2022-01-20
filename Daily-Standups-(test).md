@@ -1,19 +1,16 @@
-
 Playing with the wiki to see if we want to use tables to organize our standups:
 
-
-# 2022.01.19
-### Andrew Krage 
-
+# yyyy.mm.dd
+### Person One
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    listen to orientation, account setup
+    things done since last standup
   </td>       
   <tr><td>doing </td><td>
-    listen to lecture on git, html/css, overview of one-on-ones tests and QA
+    plan of what you will do until next standup
   </td>   
   <tr><td>blockers</td><td>
-    none
+    things preventing you from executing your plan
   </td></tr>    
 </table>
 
