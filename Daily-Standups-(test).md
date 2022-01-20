@@ -31,3 +31,9 @@ or HTML
   <tr><td>Juicy Apples</td>   <td>1.99</td>       <td>739</td></tr>
   <tr><td>Bananas</td>        <td>1.89</td>       <td>6</td></tr>
 </table>
+
+| 2022.01.20 | Michael Garner |
+|---|:---|
+| did | Watched videos on subjects and went over in HTML/CSS Book |
+| doing | W3 Schools Tutorials |
+| blockers | none |
