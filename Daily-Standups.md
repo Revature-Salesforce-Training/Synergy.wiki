@@ -15,6 +15,11 @@ did: studied javascript
 doing: none
 blockers: none
 
+Michael
+did: worked on github, html/css/javascript revision
+doing: trailhead/salesforce progress 
+blockers: none
+
 (didn't have time to finish due to being pulled back into the main room)
 
 | 2022.01.19 | Andrew Krage |
