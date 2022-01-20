@@ -1,4 +1,4 @@
-# 2022.01.20
+## 2022.01.20
 
 Whitney
 did: listen to orientation, account setup 
