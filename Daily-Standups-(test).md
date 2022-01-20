@@ -13,6 +13,18 @@ Playing with the wiki to see if we want to use tables to organize our standups:
     things preventing you from executing your plan
   </td></tr>    
 </table>
+### Person Two
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    things done since last standup
+  </td>       
+  <tr><td>doing </td><td>
+    plan of what you will do until next standup
+  </td>   
+  <tr><td>blockers</td><td>
+    things preventing you from executing your plan
+  </td></tr>    
+</table>
 
 # 2022.01.19
 ### Andrew Krage 
