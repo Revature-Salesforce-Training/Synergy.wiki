@@ -23,7 +23,7 @@ Playing with the wiki to see if we want to use tables to organize our standups:
   </td></tr>    
 </table>
 
-Table examples
+# Table Examples
 
 Markdown 
 
