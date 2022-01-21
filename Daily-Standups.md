@@ -55,7 +55,7 @@
 ### Mike
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Wrked on the challenge
+    Worked on the challenge
   </td>       
   <tr><td>doing </td><td>
     trying to get anything from lwc.dev going
