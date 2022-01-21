@@ -1,3 +1,10 @@
+## 2022.01.21
+Michael
+did: worked on review materials, javascript mainly
+doing: work on the salesforce site
+blockers: none
+
+
 ## 2022.01.20
 
 Whitney
