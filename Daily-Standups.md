@@ -1,3 +1,73 @@
+# 2022.01.25
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Review material
+  </td>       
+  <tr><td>doing </td><td>
+    Work on Project0
+  </td>   
+  <tr><td>blockers</td><td>
+    monitor broken?
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Review material w/ Mountain
+  </td>       
+  <tr><td>doing </td><td>
+    Work on project0 AND study
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Review Material w/ Whitney
+  </td>       
+  <tr><td>doing </td><td>
+    Design Project0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Review Material
+  </td>       
+  <tr><td>doing </td><td>
+    Design/Work on Project0
+  </td>   
+  <tr><td>blockers</td><td>
+    Sleeping and Lack of Sugar
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Desgin Project0
+  </td>       
+  <tr><td>doing </td><td>
+    Work on Project0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+
+============================================================
+
 # 2022.01.21
 
 ### Michael
