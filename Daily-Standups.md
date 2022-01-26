@@ -1,3 +1,70 @@
+# 2022.01.26
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on Project
+  </td>       
+  <tr><td>doing </td><td>
+    Project0 and trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead and review
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead and ERD project
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead and review
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Started Project0
+  </td>       
+  <tr><td>doing </td><td>
+    ERD Project
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ERD Project
+  </td>       
+  <tr><td>doing </td><td>
+    Finish ERD and home page P0
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+===============================================================
 # 2022.01.25
 
 ### Michael
