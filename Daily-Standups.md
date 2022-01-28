@@ -1,3 +1,70 @@
+# 2022.01.28
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead & ERD
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead & ERD
+  </td>       
+  <tr><td>doing </td><td>
+    More Trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead & ERD
+  </td>       
+  <tr><td>doing </td><td>
+    Polish ERD
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ERD & Trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finish Nav Bar
+  </td>       
+  <tr><td>doing </td><td>
+    Finish Home Page P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
 # 2022.01.27
 
 ### Michael
