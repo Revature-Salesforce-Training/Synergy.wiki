@@ -1,3 +1,71 @@
+# 2022.01.31
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Started P0, Group Study for Quizzes
+  </td>       
+  <tr><td>doing </td><td>
+    Study for QC
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailheads, Group Study for Quizzes
+  </td>       
+  <tr><td>doing </td><td>
+    Study for QC
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Layout P0, Group Study for Quizzes
+  </td>       
+  <tr><td>doing </td><td>
+    Study for QC, Work on P0
+  </td>   
+  <tr><td>blockers</td><td>
+    Trouble w/white space on P0
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P0, Group Study for Quizzes, Trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    Study for QC
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Home and Contact P0, Group Study for Quizzes
+  </td>       
+  <tr><td>doing </td><td>
+    Work on About Page for P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
+
 # 2022.01.28
 
 ### Michael
