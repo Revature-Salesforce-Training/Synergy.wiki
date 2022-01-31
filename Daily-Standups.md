@@ -48,7 +48,7 @@
     Study for QC
   </td>   
   <tr><td>blockers</td><td>
-    None
+    Recording Issues
   </td></tr>    
 </table>
 
