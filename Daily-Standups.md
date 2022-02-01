@@ -1,3 +1,71 @@
+# 2022.02.01
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead, Study Group
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailheads, Group Study
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead, Lightning Components Vid
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead, P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead, Study Group
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    Apartment hunting
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study Group
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
+
 # 2022.01.31
 
 ### Michael
