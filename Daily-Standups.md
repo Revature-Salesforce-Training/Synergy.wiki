@@ -1,3 +1,71 @@
+# 2022.02.02
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead, Footer in P0, Read through Github curriculum
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead, P0
+  </td>   
+  <tr><td>blockers</td><td>
+    Stuck on Trailhead - Needs to complete other trails
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailheads, P0
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead, P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailheads
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailheads, P0
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead, P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    About page for P0
+  </td>       
+  <tr><td>doing </td><td>
+    Making About page look nice
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
+
 # 2022.02.01
 
 ### Michael
