@@ -1,3 +1,71 @@
+# 2022.02.04
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    P0, Trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead, P0
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead, P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    CSS Grid, Trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P0
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    Car accident
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Rest
+  </td>       
+  <tr><td>doing </td><td>
+    P0 Pt. 2
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
+
 # 2022.02.03
 
 ### Michael
