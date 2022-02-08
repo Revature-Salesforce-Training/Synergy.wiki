@@ -1,3 +1,70 @@
+# 2022.02.08
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P0, lil bit of QC prep
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P0, trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P0
+  </td>       
+  <tr><td>doing </td><td>
+    P0, Presentations
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P0, QC prep
+  </td>       
+  <tr><td>doing </td><td>
+    P0
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P0, finished
+  </td>       
+  <tr><td>doing </td><td>
+    Admin certification practice
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
 # 2022.02.07
 
 ### Michael
