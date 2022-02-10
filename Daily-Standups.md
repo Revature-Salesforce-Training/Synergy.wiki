@@ -3,10 +3,10 @@
 ### Michael
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Temporarily not here
+    Temporarily absent
   </td>       
   <tr><td>doing </td><td>
-    Temporarily not here
+    Temporarily absent
   </td>   
   <tr><td>blockers</td><td>
     None
