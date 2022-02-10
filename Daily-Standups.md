@@ -3,10 +3,10 @@
 ### Michael
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Temporarily absent
+    Study, went through Github files
   </td>       
   <tr><td>doing </td><td>
-    Temporarily absent
+    Prep for admin test, apex study
   </td>   
   <tr><td>blockers</td><td>
     None
