@@ -29,10 +29,10 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Connection Issues
+    Trailhead on Apex
   </td>       
   <tr><td>doing </td><td>
-    Connection Issues
+    Current Lessons
   </td>   
   <tr><td>blockers</td><td>
     None
