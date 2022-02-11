@@ -1,3 +1,70 @@
+# 2022.02.011
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ADM practice exam
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead Apex
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Practice Exam, trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    more studying for ADM
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Practice Exam
+  </td>       
+  <tr><td>doing </td><td>
+    Practice ADM
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Practice Exam 
+  </td>       
+  <tr><td>doing </td><td>
+    ADM Practice
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Practice Exam
+  </td>       
+  <tr><td>doing </td><td>
+    Trailheads, new and old.
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
 # 2022.02.010
 
 ### Michael
