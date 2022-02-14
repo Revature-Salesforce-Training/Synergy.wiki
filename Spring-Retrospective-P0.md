@@ -6,12 +6,11 @@ The LWC website created I feel was very well done and styled very nicely! Defini
 Since I spent so much time on LWC, I had less than ideal time to work on process automation. I made some good ones like a flow that deletes and updates a record. However some of the other ones were just too basic for my liking and definitely couldve done better complex ones. 
 
 ## Mike
-## Mike
 #### What I did well
-I feel like the presentations went well. I rehearsed beforehand and everything went well. I also feel like my study habits were consistent. 
+I feel like the presentations went well. I rehearsed beforehand and everything went well. I also feel like my study habits were consistent. I feel like the website went well, and even learned some new productivity strategies. 
 
 #### What could use improvement 
-I feel like I could optimize time management a little better. I could utilize the new web resources I have found to increase my productivity.
+I feel like I could optimize time management a little better. I could utilize the new web resources I have found to increase my productivity. I could defiantly utilize more of my time on trailhead and focus on individual trailheads as needed. Outside resources could be used more as well, especially for basic html. 
 
 ## Michael
 ### What I did well
