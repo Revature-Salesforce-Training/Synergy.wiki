@@ -17,3 +17,8 @@ My time management on multiple things. A large majority of the work was rushed d
 ## Mountain
 
 ## Whitney
+### What I did well
+I was proud of the website splash page I created, simple and functional. I also felt I did well on my slides insofar as what I wanted to talk about, in what order, and the display of my ERD. Was also proud of my ERD and its development throughout my project. And I was very happy with the time distribution of my presentation.
+
+### What could use improvement
+My delivery could have been tighter; I should’ve practiced it more. My approval process could’ve gone so much smoother as well, and would have if I’d not “lost” my Reimbursement object the night before. Thus, overall, I wish I’d handled my time better and will next project.
