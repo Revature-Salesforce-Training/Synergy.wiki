@@ -23,6 +23,7 @@ My time management on multiple things. A large majority of the work was rushed d
 ## Mountain
 
 ## Whitney
+Velocity: 3/5
 ### What I did well
 I was proud of the website splash page I created, simple and functional. I also felt I did well on my slides insofar as what I wanted to talk about, in what order, and the display of my ERD. Was also proud of my ERD and its development throughout my project. And I was very happy with the time distribution of my presentation.
 
