@@ -27,3 +27,10 @@ I was proud of the website splash page I created, simple and functional. I also 
 
 ### What could use improvement
 My delivery could have been tighter; I should’ve practiced it more. My approval process could’ve gone so much smoother as well, and would have if I’d not “lost” my Reimbursement object the night before. Thus, overall, I wish I’d handled my time better and will next project.
+
+## As A Group
+### What we did well as a team
+All of our websites came out very nicely and very well done. Even though it was an indvidual project, we worked together as a team to not only help each other but also make sure everyone was on track to complete the project.
+
+### What to improve as a team
+Our time management needs improvement. Our websites came out well because we spent so much time on them and not enough time on the salesforce org. Even though we completed the requirements for process automation, alot of us feel that they couldve been better and more complex rather than simple untested ones. Also managing our time for presentation, alot of us went over time presenting so we need to work on that
