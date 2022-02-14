@@ -1,9 +1,14 @@
-### David
+## David
+### What we did Right
 
-### Mike
+### What could use improvement
 
-### Michael
+### Challenges
 
-### Moutain
+## Mike
 
-### Whitney
+## Michael
+
+## Moutain
+
+## Whitney
