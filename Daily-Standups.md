@@ -3,6 +3,73 @@
 ### Michael
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
+    Study for test
+  </td>       
+  <tr><td>doing </td><td>
+    Studty for test
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study for quiz and cert
+  </td>       
+  <tr><td>doing </td><td>
+    Study for quiz and cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study for quiz and cert
+  </td>       
+  <tr><td>doing </td><td>
+    Prepare for QC
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Practice Cert and Study Apex Code
+  </td>       
+  <tr><td>doing </td><td>
+    Start Project 1 and Trailhead
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead and Practice Cert
+  </td>       
+  <tr><td>doing </td><td>
+    Trailhead and Practice Cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
+# 2022.02.011
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
     ADM practice exam
   </td>       
   <tr><td>doing </td><td>
