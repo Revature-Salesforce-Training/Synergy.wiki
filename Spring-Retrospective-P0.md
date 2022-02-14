@@ -25,6 +25,11 @@ The implementations on the website and salesforce org was done to competition; T
 My time management on multiple things. A large majority of the work was rushed due to time mismanagement. Not all the flows were completely tested and an extra page of LWC was also unfinished. With enough time for refinement, the website would be ready for function. The presentation also went over time, so more speech practice and timing a run would be ideal.
 
 ## Mountain
+Velocity Expected: 3
+Velocity Actual: 5
+### What I did well
+
+I learned a lot about the slds-grid system...
 
 ## Whitney
 Velocity Expected: 3
