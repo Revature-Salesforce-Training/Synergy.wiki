@@ -15,12 +15,12 @@ https://developer.salesforce.com/forums/?id=9062I000000Xs9GQAS
 
 ### Support chat tab
 A tab for customers to open and send customer issues through <br>
--Web-To-Case
--Assignment Rules
--Auto Response 
--Esclation Rules
+-Web-To-Case <br>
+-Assignment Rules <br>
+-Auto Response <br>
+-Esclation Rules <br>
 
 ### Different Customer Plans
 Customers can choose between different phone plans to their need <br>
--Web-TO-Lead ??
--Products and Price book
+-Web-TO-Lead ?? <br>
+-Products and Price book <br>
