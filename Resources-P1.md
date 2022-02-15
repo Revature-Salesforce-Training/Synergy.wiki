@@ -11,6 +11,8 @@
 https://help.salesforce.com/s/articleView?id=sf.enable_experience_cloud_site.htm&type=5
 <br>
 link has a quick simple guide on how to enable and use Experience Cloud!
+<br>
+upload it to heroku then enter the url into the Experience Cloud setting (?)
 
 ## Possible Features and how to do them
 ### Forgot Password Link
