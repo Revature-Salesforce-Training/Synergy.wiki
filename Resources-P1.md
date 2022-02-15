@@ -1,0 +1,26 @@
+## Using Michaels P0 as our base
+## Roles
+### David: Jumping between stations
+### Mike: LWC Front End
+### Michael: Apex Triggers
+### Mountain: Apex Class
+### Whitney: Salesforce Org
+
+
+## Possible Features and how to do them
+### Forgot Password Link
+https://developer.salesforce.com/forums/?id=9062I000000Xs9GQAS
+<br>
+[sendEmailAfterEvent] event to send email, sample code link above
+
+### Support chat tab
+A tab for customers to open and send customer issues through <br>
+-Web-To-Case
+-Assignment Rules
+-Auto Response 
+-Esclation Rules
+
+### Different Customer Plans
+Customers can choose between different phone plans to their need <br>
+-Web-TO-Lead ??
+-Products and Price book
