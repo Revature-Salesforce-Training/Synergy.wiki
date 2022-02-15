@@ -1,3 +1,70 @@
+# 2022.02.015
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for cert
+  </td>       
+  <tr><td>doing </td><td>
+    Studied for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for qc, created user for p1, studied for cert 
+  </td>       
+  <tr><td>doing </td><td>
+    Study for quiz and cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for exam, studied for qc
+  </td>       
+  <tr><td>doing </td><td>
+    Speak with Michael about p1
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study for cert and study for sections of p1
+  </td>       
+  <tr><td>doing </td><td>
+    Study for cert and study for sections of p1
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Set up github for project 1, set up page for p1 on wiki, research for p1 and studied for qc
+  </td>       
+  <tr><td>doing </td><td>
+    Study for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
 # 2022.02.014
 
 ### Michael
@@ -6,7 +73,7 @@
     Study for test
   </td>       
   <tr><td>doing </td><td>
-    Studty for test
+    Study for test
   </td>   
   <tr><td>blockers</td><td>
     None
