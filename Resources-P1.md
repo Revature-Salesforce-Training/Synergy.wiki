@@ -7,6 +7,11 @@
 ### Whitney: Salesforce Org
 
 
+## Experience Cloud
+https://help.salesforce.com/s/articleView?id=sf.enable_experience_cloud_site.htm&type=5
+<br>
+link has a quick simple guide on how to enable and use Experience Cloud!
+
 ## Possible Features and how to do them
 ### Forgot Password Link
 https://developer.salesforce.com/forums/?id=9062I000000Xs9GQAS
