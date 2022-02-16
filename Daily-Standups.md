@@ -29,7 +29,7 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Study for cert and watched youtube videos 
+    Study for cert and watched youtube videos on salesforce 
   </td>       
   <tr><td>doing </td><td>
     Study for cert
