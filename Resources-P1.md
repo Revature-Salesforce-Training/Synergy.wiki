@@ -26,6 +26,7 @@ A tab for customers to open and send customer issues through <br>
 -Assignment Rules <br>
 -Auto Response <br>
 -Esclation Rules <br>
+https://sfdcpanther.wordpress.com/2018/02/12/how-to-implement-live-agent-into-salesforce-from-scratch/ <br>
 
 ### Different Customer Plans
 Customers can choose between different phone plans to their need <br>
