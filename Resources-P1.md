@@ -7,6 +7,11 @@
 ### Whitney: Salesforce Org
 
 
+## To Do List
+### Login and Sign Up working
+### 
+
+
 ## Experience Cloud
 https://help.salesforce.com/s/articleView?id=sf.enable_experience_cloud_site.htm&type=5
 <br>
@@ -19,6 +24,8 @@ upload it to heroku then enter the url into the Experience Cloud setting (?)
 https://developer.salesforce.com/forums/?id=9062I000000Xs9GQAS
 <br>
 [sendEmailAfterEvent] event to send email, sample code link above
+<br>
+https://salesforceprofs.com/how-to-get-url-params-in-lwc/
 
 ### Support chat tab
 A tab for customers to open and send customer issues through <br>
