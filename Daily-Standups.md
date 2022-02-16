@@ -1,3 +1,70 @@
+# 2022.02.016
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for cert
+  </td>       
+  <tr><td>doing </td><td>
+    Studied for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study for cert
+  </td>       
+  <tr><td>doing </td><td>
+    Study for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study for cert and watched youtube videos 
+  </td>       
+  <tr><td>doing </td><td>
+    Study for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Study for cert
+  </td>       
+  <tr><td>doing </td><td>
+    Study for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for cert 
+  </td>       
+  <tr><td>doing </td><td>
+    Study for cert
+  </td>   
+  <tr><td>blockers</td><td>
+    None
+  </td></tr>    
+</table>
+====================================================
 # 2022.02.015
 
 ### Michael
