@@ -12,9 +12,8 @@
 ### Support chat/web page
 ### Customer Plans
 
-
-### https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.apex
-Connecting apex and lwc!!
+##
+https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.apex
 
 
 ## Experience Cloud
