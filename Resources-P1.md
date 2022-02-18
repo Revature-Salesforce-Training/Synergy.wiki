@@ -1,10 +1,10 @@
 ## Using Michaels P0 as our base
 ## Roles
-### David: Jumping between stations
-### Mike: LWC Front End
-### Michael: Apex Triggers
-### Mountain: Apex Class
-### Whitney: Salesforce Org
+### David: 
+### Mike: 
+### Michael: 
+### Mountain: 
+### Whitney: 
 
 
 ## To Do List
