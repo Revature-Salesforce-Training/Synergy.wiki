@@ -9,8 +9,11 @@
 
 ## To Do List
 ### Login and Sign Up working
-### Support chat/web page
-### Customer Plans
+### Support chat
+### Support Form
+### Shop
+### Forgot Password
+
  
 ## Connecting apex and lwc!!
 https://developer.salesforce.com/docs/component-library/documentation/en/lwc/lwc.apex
