@@ -9,7 +9,7 @@
 
 ## To Do List
 ### Login and Sign Up working
-### Support chat
+### Support live chat
 ### Support Form
 ### Shop
 ### Forgot Password
