@@ -1,10 +1,10 @@
 ## Using Michaels P0 as our base
 ## Roles
-### David: 
-### Mike: 
-### Michael: 
-### Mountain: 
-### Whitney: 
+### David: Live Chat
+### Mike: Support Form
+### Michael: Login Sign up
+### Mountain: Shop
+### Whitney: Forgot Password
 
 
 ## To Do List
