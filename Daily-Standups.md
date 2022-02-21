@@ -1,3 +1,70 @@
+# 2022.02.21
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ADM Exam
+  </td>       
+  <tr><td>doing </td><td>
+    Project 1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ADM Exam
+  </td>       
+  <tr><td>doing </td><td>
+    Project 1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead + ADM Exam 
+  </td>       
+  <tr><td>doing </td><td>
+    Project1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ADM Exam
+  </td>       
+  <tr><td>doing </td><td>
+    Project 1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    ADM Exam & Project 1
+  </td>       
+  <tr><td>doing </td><td>
+    Project 1
+  </td>   
+  <tr><td>blockers</td><td>
+    Images on experince builder
+  </td></tr>    
+</table>
+
 # 2022.02.018
 
 ### Michael
