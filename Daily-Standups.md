@@ -1,3 +1,73 @@
+# 2022.02.22
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on login and signup page
+  </td>       
+  <tr><td>doing </td><td>
+    Work on login and signup
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P1
+  </td>       
+  <tr><td>doing </td><td>
+    Work on forget password feature
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P1
+  </td>       
+  <tr><td>doing </td><td>
+    P1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Trailhead
+  </td>       
+  <tr><td>doing </td><td>
+    P1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Implented the live chat
+  </td>       
+  <tr><td>doing </td><td>
+    Work on P1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+
+
+
 # 2022.02.21
 
 ### Michael
