@@ -1,3 +1,71 @@
+# 2022.02.23
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    P1
+  </td>       
+  <tr><td>doing </td><td>
+    P1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Forgot Password Front End
+  </td>       
+  <tr><td>doing </td><td>
+    Front Password Front End
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    
+  </td>       
+  <tr><td>doing </td><td>
+    
+  </td>   
+  <tr><td>blockers</td><td>
+    
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Support Page
+  </td>       
+  <tr><td>doing </td><td>
+    Support Page
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Forgot Password Apex
+  </td>       
+  <tr><td>doing </td><td>
+    Forgot Password Front End
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+
 # 2022.02.22
 
 ### Michael
