@@ -19,7 +19,7 @@
     Forgot Password Front End
   </td>       
   <tr><td>doing </td><td>
-    Front Password Front End
+    Forgot Password Front End
   </td>   
   <tr><td>blockers</td><td>
     none
