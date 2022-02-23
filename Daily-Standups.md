@@ -29,13 +29,13 @@
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Worked Shop page
   </td>       
   <tr><td>doing </td><td>
-    
+    Work Shop page
   </td>   
   <tr><td>blockers</td><td>
-    
+    none
   </td></tr>    
 </table>
 
