@@ -1,3 +1,72 @@
+# 2022.01.20
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished Login/Singup funcationality
+  </td>       
+  <tr><td>doing </td><td>
+    Style login/signup
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on products/price book, forgotpassword
+  </td>       
+  <tr><td>doing </td><td>
+    style forgotpassword
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Styled Shop Page
+  </td>       
+  <tr><td>doing </td><td>
+    Work on apex class/trigger
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on Support Form
+  </td>       
+  <tr><td>doing </td><td>
+    Styling
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Forgot Password Functionality
+  </td>       
+  <tr><td>doing </td><td>
+    Style Forgot Password
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+
+
 # 2022.02.23
 
 ### Michael
