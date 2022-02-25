@@ -1,3 +1,71 @@
+# 2022.02.25
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished P1
+  </td>       
+  <tr><td>doing </td><td>
+    Review PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished P1
+  </td>       
+  <tr><td>doing </td><td>
+    Review Admin Cert
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished P1
+  </td>       
+  <tr><td>doing </td><td>
+    Study for PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished P1
+  </td>       
+  <tr><td>doing </td><td>
+    Study for Cert Exam
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished P1
+  </td>       
+  <tr><td>doing </td><td>
+    Sleep
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+
 # 2022.02.24
 
 ### Michael
