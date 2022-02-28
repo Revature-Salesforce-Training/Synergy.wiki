@@ -8,10 +8,10 @@ Definitely lack of communication and coordination with the rest of my team which
 
 ## Mike 
 ### What I did well
-
+I got a lot of the salesforce customization out of the way quickly and I managed to accomplish preparation for things like the website font. I felt like I worked well with the team and everything went smoothly handing things off from person to person. I also took initiative with the design process a bit. 
 
 ### What could use improvement 
-
+I'm working to improve coding speed and comprehension. I could work on planning out priorities so that things aren't as last minute for the next project. I intend to try to stay ahead and be more vocal about noticing things. 
 
 ## Michael
 ### What I did well
