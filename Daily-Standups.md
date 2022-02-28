@@ -1,4 +1,4 @@
-# 2022.02.25
+# 2022.02.28
 
 ### Michael
 <table style="margin-left: auto; margin-right: auto;">
@@ -7,6 +7,73 @@
   </td>       
   <tr><td>doing </td><td>
     Review PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for ADM and Revature Quizzes
+  </td>       
+  <tr><td>doing </td><td>
+    Studied for QC and ADM
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied Github notes and Completed a Trailmix
+  </td>       
+  <tr><td>doing </td><td>
+    Studying for QC 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished P1
+  </td>       
+  <tr><td>doing </td><td>
+    Study for Cert Exam
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Reviewed Github Notes
+  </td>       
+  <tr><td>doing </td><td>
+    Plan out Project
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+# 2022.02.25
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for PD1 and looked into SOAP and Restful Syntax
+  </td>       
+  <tr><td>doing </td><td>
+    Review next project
   </td>   
   <tr><td>blockers</td><td>
     none
