@@ -38,6 +38,7 @@ My time management could be better, though it was better this time than the last
 
 ## As A Group
 ### What we did well as a team
-
+The group had good teamwork. Good support. We pushed each other to accomplish our goals, and all of us helped-out when we were done with our components. We worked through really hard problems, instead of letting them deter us. We practiced our presentation several times times to make sure our hand-offs were smooth and time-appropriate. 
 
 ### What to improve as a team
+Though we did _better_ with time-management, it still needs to be tweaked a bit. We also need to keep an eye on the bites we take with regard to how much we can chew. 
