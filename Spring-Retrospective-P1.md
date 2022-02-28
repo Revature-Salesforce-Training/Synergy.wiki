@@ -7,10 +7,10 @@ Definitely lack of communication and coordination with the rest of my team which
 
 
 ## Mike 
-#### What I did well
+### What I did well
 
 
-#### What could use improvement 
+### What could use improvement 
 
 
 ## Michael
