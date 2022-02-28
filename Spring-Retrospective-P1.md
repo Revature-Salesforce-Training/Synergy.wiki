@@ -23,7 +23,7 @@
 
 ### What I did well
 
-I learned a lot about the slds-grid system...
+### What could use improvement
 
 ## Whitney
 
