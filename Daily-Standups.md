@@ -42,7 +42,7 @@
 ### Mike
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    Finished P1
+    Studied for Cert Exam
   </td>       
   <tr><td>doing </td><td>
     Study for Cert Exam
