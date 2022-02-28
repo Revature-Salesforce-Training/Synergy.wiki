@@ -16,8 +16,11 @@ Definitely lack of communication and coordination with the rest of my team which
 ## Michael
 ### What I did well
 
-### What could use improvement
+I believe that I personally did well in terms of workload. I managed to reach out to most members and contribute good amount after also finishing my own portion of the project. I worked on the Login/Registration, couple of apex classes, trigger, lead assignments/queues; Along with that, additional apex classes and triggers for multiple teammates and guided them through coding or features.
 
+### What could use improvement
+I could handle my rest times better, did less work and given myself more breaks. Productivity can be higher if adequate rest is given.
+However, we were short on time since the ADM exam was just finished on Sunday.
 
 ## Mountain
 
