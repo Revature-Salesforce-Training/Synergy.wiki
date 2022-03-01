@@ -3,36 +3,37 @@
 ### Michael
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
+     Reviewed PD1
     
   </td>       
   <tr><td>doing </td><td>
-    
+    Tentatively working on Project
   </td>   
   <tr><td>blockers</td><td>
-    
+    none
   </td></tr>    
 </table>
 
 ### Whitney
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    studied for QC and did a trailhead
   </td>       
   <tr><td>doing </td><td>
-    
+    studying for ADM
   </td>   
   <tr><td>blockers</td><td>
-    
+    none
   </td></tr>    
 </table>
 
 ### Mountain
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+   worked on main div for card display
   </td>       
   <tr><td>doing </td><td>
-    
+    work more project 1, (include images) and descriptions
   </td>   
   <tr><td>blockers</td><td>
     
@@ -42,10 +43,10 @@
 ### Mike
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    studied for QCs
   </td>       
   <tr><td>doing </td><td>
-    
+    studying for certs 
   </td>   
   <tr><td>blockers</td><td>
     
@@ -55,10 +56,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    studied for QC, created a spreadsheet for Proj 2
   </td>       
   <tr><td>doing </td><td>
-    
+    Work on Proj 2
   </td>   
   <tr><td>blockers</td><td>
     
