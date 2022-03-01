@@ -33,7 +33,7 @@
    worked on main div for card display
   </td>       
   <tr><td>doing </td><td>
-    work more project 1, (include images) and descriptions
+    work more on project 2, (include images) and descriptions
   </td>   
   <tr><td>blockers</td><td>
     
