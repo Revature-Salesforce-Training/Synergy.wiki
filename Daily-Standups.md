@@ -1,3 +1,72 @@
+# 2022.03.02
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Reviewed PD1 and Github Notes
+     Started NavBar
+    
+  </td>       
+  <tr><td>doing </td><td>
+    Review PD1 more and work on NavBar
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked a little on Proj 2 and studied Github notes
+  </td>       
+  <tr><td>doing </td><td>
+    Continue Proj2 and Studying Github
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Watched youtube videos on Aura Components
+  </td>       
+  <tr><td>doing </td><td>
+   Add event handlers for buttons on product grid
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    studied for certs
+  </td>       
+  <tr><td>doing </td><td>
+    studying for certs and working P2 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    added objects and fields to salesforce org for proj 2
+  </td>       
+  <tr><td>doing </td><td>
+    work on Apex for filtering data
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.01
 
 ### Michael
