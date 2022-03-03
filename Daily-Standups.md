@@ -3,6 +3,81 @@
 ### Michael
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
+     Studied Aura Components
+     Continued working NavBar
+    
+  </td>       
+  <tr><td>doing </td><td>
+    Work on the functionality of the Nav bar.  
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied Aura components 
+    Studied for the ADM
+  </td>       
+  <tr><td>doing </td><td>
+    Continuing studying Aura components 
+    Continuing for the working on Class for Proj 2
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Worked on Portfolio
+   Created for classes for all buttons and containers
+  </td>       
+  <tr><td>doing </td><td>
+   Create an object to simulate data from database
+   Add Event Listener
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    studied for certs
+    
+  </td>       
+  <tr><td>doing </td><td>
+    studying for certs and working P2 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on Apex Code
+    Worked on Portfolio
+  </td>       
+  <tr><td>doing </td><td>
+   Working on Frontend
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+# 2022.03.02
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
      Reviewed PD1 and Github Notes
      Started NavBar
     
