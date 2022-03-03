@@ -48,11 +48,11 @@
 ### Mike
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    studied for certs
+    studied aura components and qc material next week
     
   </td>       
   <tr><td>doing </td><td>
-    studying for certs and working P2 
+    continue studying aura components and qc material 
   </td>   
   <tr><td>blockers</td><td>
     none
