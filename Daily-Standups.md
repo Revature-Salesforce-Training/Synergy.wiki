@@ -1,3 +1,81 @@
+# 2022.03.04
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+     Studied Aura Components
+     Working on Apex and Testing 
+    
+  </td>       
+  <tr><td>doing </td><td>
+    Keep working on Apex classes and how to return a Map   
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied Aura Components on Trailhead
+    Studied for the ADM
+  </td>       
+  <tr><td>doing </td><td>
+    Continuing studying Aura components 
+    Continuing studying for ADM 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Added degrees to portfolio   
+   Improved layout and effects of product grid
+   Added event handlers and object literals to query to simulated database
+   
+  </td>       
+  <tr><td>doing </td><td>
+    Work on "add to cart" functionality
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    studied for qc and quiz, 
+    and a bit of project 2
+    
+  </td>       
+  <tr><td>doing </td><td>
+   ADM and qc material 
+    Work styling buttons
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished the filter logic for search bar
+    Finish portfolio
+  </td>       
+  <tr><td>doing </td><td>
+   Working styling search bar
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.03
 
 ### Michael
