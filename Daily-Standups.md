@@ -6,7 +6,7 @@
     Studied Aura, worked on P2
   </td>       
   <tr><td>doing </td><td>
-    Studying for QC, P2   
+    Studying for QC, working styling search bar   
   </td>   
   <tr><td>blockers</td><td>
     none
@@ -58,7 +58,7 @@
     Apex triggers and testing for P2
   </td>       
   <tr><td>doing </td><td>
-    Aura component for p2, Working styling search bar
+    Aura component for p2
   </td>   
   <tr><td>blockers</td><td>
     none
