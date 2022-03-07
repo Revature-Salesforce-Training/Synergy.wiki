@@ -1,3 +1,70 @@
+# 2022.03.05
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied Aura, worked on P2
+  </td>       
+  <tr><td>doing </td><td>
+    Studying for QC, P2   
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for the ADM, aura, worked on P2
+  </td>       
+  <tr><td>doing </td><td>
+    Studying Aura for QC, P2 work 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Finished card grid prototype, studied for quizzes
+  </td>       
+  <tr><td>doing </td><td>
+    Working on P2
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for qc and quiz, P2
+    </td>       
+  <tr><td>doing </td><td>
+    Studying for QC, P2
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Apex triggers and testing for P2
+  </td>       
+  <tr><td>doing </td><td>
+    Aura component for p2, Working styling search bar
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.04
 
 ### Michael
