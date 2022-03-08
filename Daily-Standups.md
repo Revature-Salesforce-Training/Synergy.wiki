@@ -1,3 +1,70 @@
+# 2022.03.08
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P2 a lot, Aura
+  </td>       
+  <tr><td>doing </td><td>
+    Working on P2   
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for the QC, P2
+  </td>       
+  <tr><td>doing </td><td>
+    P2 work 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Worked on Aura Trailhead, worked on static resources for P2
+  </td>       
+  <tr><td>doing </td><td>
+    Working on P2
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mike
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for QC, worked on P2 and debugged console
+    </td>       
+  <tr><td>doing </td><td>
+    Work on P2
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P2, styled site
+  </td>       
+  <tr><td>doing </td><td>
+    Aura component for P2, prep for presentation
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.07
 
 ### Michael
