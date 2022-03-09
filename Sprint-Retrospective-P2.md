@@ -1,8 +1,8 @@
 ## David
 ### What I did well
-
+I am very proud of my backend work, setting up the org or the team and implementing dynamic apex for my feature.
 ### What could use improvement
-
+What I need to improve on is working with multiple packages with multiple people as well as could've styled by sidebar filter more but since I was using the prebuilt lighting radio group, it didn't apply the CSS I tried applying.
 
 ## Michael
 ### What I did well
