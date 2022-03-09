@@ -13,8 +13,10 @@
 ## Mountain
 
 ### What I did well
+Started early and got a viable prototype up and running in four days.  Communicated requirements and expectations early as well. 
 
 ### What could use improvement
+More research on how to integrate data returned from apex classes into the frontend.  Specifically, troubleshooting the @wire decorator.   
 
 ## Whitney
 ### What I did well
