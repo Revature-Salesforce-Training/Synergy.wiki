@@ -25,7 +25,7 @@ More research on how to integrate data returned from apex classes into the front
 
 ## Whitney
 ### What I did well
-Time management was great this time around. Front end was easier this time for me, than back end, aside from setting up the Card App in Salesforce, creating tabs and objects, fields. Presenting has actually become fun. I was more comfortable presenting this time. Did better on my Apex than I thought would do. Once again, I learned a lot about coding and understanding how it works.
+Time management was great this time around. Front end was easier this time for me, than back end, aside from setting up the Card App in Salesforce, creating tabs and objects, fields. Presenting has actually become fun; I was more comfortable this time. Did better on my Apex than I thought would. Once again, I learned a lot about coding and understanding how it works.
 
 ### What could use improvement
 I will focus on organizing better, though these projects are putting that in perspective. I am still pushing myself to learn become more comprehensive in coding.
