@@ -26,11 +26,10 @@ More research on how to integrate data returned from apex classes into the front
 
 ## Whitney
 ### What I did well
-I managed my time better for this project, in contrast to P0, for sure. I navigated my way around the admin part with ease. I was more comfortable presenting this time. Actually did better on my Apex class and trigger than I thought was doing, initially. I learned a lot about coding.
+Time management was great this time around. Front end was easier this time for me, than back end, aside from setting up the Card App in Salesforce, creating tabs and objects, fields. Presenting has actually become fun. I was more comfortable presenting this time. Did better on my Apex than I thought would do. Once again, I learned a lot about coding and understanding how it works.
 
 ### What could use improvement
-My time management could be better, though it was better this time than the last. I could start sooner. I am pushing myself to learn become more comprehensive in coding. 
-
+I will focus on organizing better, though these projects are putting that in perspective. I am still pushing myself to learn become more comprehensive in coding.
 
 ## As A Group
 ### What we did well as a team
