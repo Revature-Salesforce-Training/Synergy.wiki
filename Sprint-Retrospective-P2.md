@@ -11,7 +11,6 @@ Communication was good, I asked for and recieved help as well.
 As for project itself, as a group we managed to start early, but ran into some trouble along the way.
 All the requirements of p2 was completed in time for the presentation.
 
-
 ### What could use improvement
 Learn more about the use of packages, the practical application of packages caused a lot of problems earlier on. 
 Could've worked more on the front end as well for styling like I did with p0 and p1.
@@ -33,7 +32,7 @@ I will focus on organizing better, though these projects are putting that in per
 
 ## As A Group
 ### What we did well as a team
-The group had good teamwork. Good support. We pushed each other to accomplish our goals, and all of us helped-out when we were done with our components. We worked through really hard problems, instead of letting them deter us. We practiced our presentation several times times to make sure our hand-offs were smooth and time-appropriate. 
+We worked persistently and patiently through considerable package/uploading code issues. There was a lot of group work and support. When the project came together, we worked hard as a team to make our presentation seamless, practicing to make sure our explanations and hand-offs were smooth and time-managed. Time-management, overall, was on the right track.
 
 ### What to improve as a team
-Though we did _better_ with time-management, it still needs to be tweaked a bit. We also need to keep an eye on the bites we take with regard to how much we can chew. 
+There are opportunities for us to work on our communication. There’s also room for improvement on broader organization-integration on the team level. 
