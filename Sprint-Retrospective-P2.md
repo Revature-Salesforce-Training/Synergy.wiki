@@ -6,6 +6,10 @@
 
 ## Michael
 ### What I did well
+I worked with my other group members well, I involved myself with pair'd coding as much as possible.
+Communication was good, I asked for and recieved help as well.
+As for project itself, as a group we managed to start early, but ran into some trouble along the way.
+All the requirements of p2 was completed in time for the presentation.
 
 
 ### What could use improvement
