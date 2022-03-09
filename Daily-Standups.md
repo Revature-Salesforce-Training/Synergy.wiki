@@ -1,3 +1,57 @@
+# 2022.03.09
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P2
+  </td>       
+  <tr><td>doing </td><td>
+    Review past material, study PD1   
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P2
+  </td>       
+  <tr><td>doing </td><td>
+    Study Trailheads 
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+   Worked on P2
+  </td>       
+  <tr><td>doing </td><td>
+    Relax
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on P2
+  </td>       
+  <tr><td>doing </td><td>
+    Relax
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.08
 
 ### Michael
