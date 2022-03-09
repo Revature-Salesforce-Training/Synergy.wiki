@@ -13,6 +13,8 @@ All the requirements of p2 was completed in time for the presentation.
 
 
 ### What could use improvement
+Learn more about the use of packages, the practical application of packages caused a lot of problems earlier on. 
+Could've worked more on the front end as well for styling like I did with p0 and p1.
 
 ## Mountain
 
