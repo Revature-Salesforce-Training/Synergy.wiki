@@ -42,10 +42,10 @@
 ### David
 <table style="margin-left: auto; margin-right: auto;">
   <tr><td>did</td><td>
-    
+    Went over Visualforce notes
   </td>       
   <tr><td>doing </td><td>
-    
+    Hackathon, review for cumulative quizzes, QC
   </td>   
   <tr><td>blockers</td><td>
     none
