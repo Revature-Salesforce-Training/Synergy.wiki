@@ -1,3 +1,57 @@
+# 2022.03.11
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished Visualforce Trailheads, worked hard on Hackathon
+  </td>       
+  <tr><td>doing </td><td>
+    Study for PD1, cumulative QC, quizzes
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Finished Visualforce Trailheads, worked on Hackathon
+  </td>       
+  <tr><td>doing </td><td>
+    Study for PD1, cumulative QC, quizzes
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on Hackathon
+  </td>       
+  <tr><td>doing </td><td>
+    Take PD1 Practice Exam
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Worked on Hackathon
+  </td>       
+  <tr><td>doing </td><td>
+    Take PD1 Practice Exam
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.10
 
 ### Michael
