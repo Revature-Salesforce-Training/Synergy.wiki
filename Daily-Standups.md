@@ -1,3 +1,57 @@
+# 2022.03.14
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Attempted to study for quizzes, engaged in setup for P3, PD1 practice
+  </td>       
+  <tr><td>doing </td><td>
+    Study for QC
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for quizzes, engaged in setup for P3, PD1 practice
+  </td>       
+  <tr><td>doing </td><td>
+    Study for QC
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for quizzes, engaged in setup for P3
+  </td>       
+  <tr><td>doing </td><td>
+    Studying for PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Studied for quizzes, PD1 practice
+  </td>       
+  <tr><td>doing </td><td>
+    Studying for QC, setup for P3
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.11
 
 ### Michael
