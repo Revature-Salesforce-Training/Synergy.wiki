@@ -1,3 +1,57 @@
+# 2022.03.15
+
+### Michael
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Met for P3 setup, studied for QC
+  </td>       
+  <tr><td>doing </td><td>
+    P3, PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Whitney
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Met for P3 setup, studied for QC
+  </td>       
+  <tr><td>doing </td><td>
+    P3, PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### Mountain
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Met for P3 setup, wireframing for P3
+  </td>       
+  <tr><td>doing </td><td>
+    More wireframing for P3
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
+### David
+<table style="margin-left: auto; margin-right: auto;">
+  <tr><td>did</td><td>
+    Met for P3 setup, studied for QC
+  </td>       
+  <tr><td>doing </td><td>
+    Study for PD1
+  </td>   
+  <tr><td>blockers</td><td>
+    none
+  </td></tr>    
+</table>
+
 # 2022.03.14
 
 ### Michael
